@@ -30,6 +30,6 @@ If you want to add labels or edit this wiki you can become a member by filing an
 Once you become a member you might find that you are receiving a whole lot of email notifications from this repo.  You can change your email notifications in Settings.
 
 ## Member Golden Rules
-* Don't remove someone else's label.  Feel free to add your own though!
-* Don't post security vulnerabilities; email support@artefactual.com
-* Be respectful to others at all times!
+* Please don't remove someone else's label.  Feel free to add your own though!
+* Please don't post security vulnerabilities; email support@artefactual.com
+* Please don't add a milestone (such as a release version milestone) - that's for our product owner to figure out!
