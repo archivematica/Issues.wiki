@@ -33,4 +33,4 @@ Once you become a member you might find that you are receiving a whole lot of em
 ## Member Golden Rules
 * Please don't remove someone else's label.  Feel free to add your own label though and also ask questions - if you're wondering why a label is X instead of Y, ask for clarification.
 * Please don't post security vulnerabilities; email support@artefactual.com
-* Please don't add a milestone (such as a release version milestone) - that's for our product owner to figure out!
+* Please don't add a milestone (such as a release version milestone)
