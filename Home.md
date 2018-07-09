@@ -13,7 +13,7 @@ All changes to the code should start with an issue. All suggestions for enhancem
 
 An issue should describe a behaviour without implying a solution. The pull request that may follow (if changes to the codebase are necessary) then fixes the problem.  
 
-At Artefactual we follow the convention of starting an issue title with the word 'Problem' to remind us that we should be writing about how Archivematica's behaviour is not performing as expected (bug) or as it could (enhancement). We encourage others to follow this style (but it's not necessary).
+At Artefactual we follow the convention of starting an issue title with the word 'Problem' to remind us that we should be writing about how Archivematica's behaviour is not performing as it should (bug) or as it could (enhancement). We encourage others to follow this style (but it's not necessary).
 
 For examples of issues, go to our [artefactual/archivematica](https://github.com/artefactual/archivematica/issues) repo.
 
