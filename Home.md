@@ -11,9 +11,9 @@ All changes to the code should start with an issue. All suggestions for enhancem
 
 An issue should describe a behaviour without implying a solution. The pull request that may follow (if changes to the code are necessary) then fixes the problem.  
 
-At Artefactual our issue titles usually start with the word 'Problem' just to keep us on track. We encourage others to follow this style (but it's not necessary).
+At Artefactual we follow the convention of starting an issue title with the word 'Problem' to remind us that we should be writing about how Archivematica's behaviour is not performing as expected (bug) or as it could (enhancement). We encourage others to follow this style (but it's not necessary).
 
-For examples, go to our [artefactual/archivematica](https://github.com/artefactual/archivematica/issues) repo.
+For examples of issues, go to our [artefactual/archivematica](https://github.com/artefactual/archivematica/issues) repo.
 
 ## Adding labels
 Labels help to organize issues and pull requests. Only members of the Archivematica organization can add labels. Artefactual has created a [list of reserved and unreserved labels](https://docs.google.com/spreadsheets/d/1hPeZTL0XuWBxk021VAnmYWiRX6Sc3Ch1wMknO0gkLAA/edit#gid=1813603898) for all members to use. 
