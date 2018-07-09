@@ -16,7 +16,7 @@ At Artefactual our issue titles usually start with the word 'Problem' just to ke
 For examples, go to our [artefactual/archivematica](https://github.com/artefactual/archivematica/issues) repo.
 
 ## Adding labels
-Labels help to organize issues and pull requests. Only members of the Archivematica organization can add labels. 
+Labels help to organize issues and pull requests. Only members of the Archivematica organization can add labels. Artefactual has created a [list of reserved and unreserved labels](https://docs.google.com/spreadsheets/d/1hPeZTL0XuWBxk021VAnmYWiRX6Sc3Ch1wMknO0gkLAA/edit#gid=1813603898) for all members to use. 
 
 * TYPE labels indicate the nature of the issues as it relates to the extent of the code change (ie bug, enhancement, feature)
 * STATUS labels indicate the state that an issue is in during different phases of development (ie ready, review, verified)
