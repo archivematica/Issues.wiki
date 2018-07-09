@@ -6,10 +6,12 @@ The Issues repository (repo) is the place to file Archivematica bug reports as w
 
 Artefactual will now be filing all new issues related to Archivematica in this repo. As much as possible, no new issues will be filed against any of the existing repos in the Artefactual organization.
 
+To see at-a-glance how work is progressing across all Artefactual/archivematica repos you can view our [waffleboard](https://waffle.io/artefactual/archivematica).  
+
 ## How to file an issue
 All changes to the code should start with an issue. All suggestions for enhancements should start with an issue.
 
-An issue should describe a behaviour without implying a solution. The pull request that may follow (if changes to the code are necessary) then fixes the problem.  
+An issue should describe a behaviour without implying a solution. The pull request that may follow (if changes to the codebase are necessary) then fixes the problem.  
 
 At Artefactual we follow the convention of starting an issue title with the word 'Problem' to remind us that we should be writing about how Archivematica's behaviour is not performing as expected (bug) or as it could (enhancement). We encourage others to follow this style (but it's not necessary).
 
@@ -22,7 +24,6 @@ Labels help to organize issues and pull requests. Only members of the Archivemat
 * STATUS labels indicate the state that an issue is in during different phases of development (ie ready, review, verified)
 * REQUEST labels are an at-a-glance way to indicate to other community members that an issue needs extra attention (ie discussion, help wanted)
 * SEVERITY labels indicate the level of seriousness of a reported problem (critical, high, medium)
-
 
 ## Becoming an Archivematica member
 If you want to add labels or edit this wiki you can become a member by filing an issue in this repo!  Title your issue "Request membership"
