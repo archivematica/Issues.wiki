@@ -20,10 +20,14 @@ For examples of issues, go to our [artefactual/archivematica](https://github.com
 ## Adding labels
 Labels help to organize issues and pull requests. Only members of the Archivematica organization can add labels. Artefactual has created a [list of reserved and unreserved labels](https://docs.google.com/spreadsheets/d/1hPeZTL0XuWBxk021VAnmYWiRX6Sc3Ch1wMknO0gkLAA/edit#gid=1813603898) for all members to use. 
 
-* TYPE labels indicate the nature of the issues as it relates to the extent of the code change (ie bug, enhancement, feature)
-* STATUS labels indicate the state that an issue is in during different phases of development (ie ready, review, verified)
-* REQUEST labels are an at-a-glance way to indicate to other community members that an issue needs extra attention (ie discussion, help wanted)
-* SEVERITY labels indicate the level of seriousness of a reported problem (critical, high, medium)
+Reserved labels are maintained by Artefactual and must not be deleted, changed, or added to without the express consent of the product owner. Adding new labels to the reserved set should only be done after communal discussion and with a clearly-defined need in mind. Reserved labels always begin with one of the following four terms:
+
+* **REQUEST** labels are an at-a-glance way to indicate to other community members that an issue needs extra attention (ie discussion, help wanted)
+* **SEVERITY** labels indicate the level of seriousness of a reported problem (critical, high, medium)
+* **STATUS** labels indicate the state that an issue is in during different phases of development (ie ready, review, verified)
+* **TYPE** labels indicate the nature of the issues as it relates to the extent of the code change (ie bug, enhancement, feature)
+
+Unreserved labels can be created on the fly by anyone who is a member of the Archivematica repository. Theme labels (i.e. `Continuous integration`) are meant to help community members see related issues and to facilitate searching, either in Github or Waffle. Client labels (i.e. `IISH`) are used by Artefactual to track client work, and will be regularly deleted to keep the list of available labels manageable. Sponsorship of a feature is always maintained in the release notes. Colours don't matter, but try not to use any of the reserved colours.
 
 ## Becoming an Archivematica member
 If you want to add labels or edit this wiki you can become a member by filing an issue in this repo!  Title your issue "Request membership"
