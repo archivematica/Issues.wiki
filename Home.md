@@ -18,7 +18,7 @@ At Artefactual we follow the convention of starting an issue title with the word
 For examples of issues, go to our [artefactual/archivematica](https://github.com/artefactual/archivematica/issues) repo.
 
 ## Adding labels
-Labels help to organize issues and pull requests. Only members of the Archivematica organization can add labels. Artefactual has created a [list of reserved and unreserved labels](https://docs.google.com/spreadsheets/d/1hPeZTL0XuWBxk021VAnmYWiRX6Sc3Ch1wMknO0gkLAA/edit#gid=1813603898) for all members to use. 
+[Labels](https://github.com/archivematica/Issues/labels) help to organize issues and pull requests. Only members of the Archivematica organization can add labels. Artefactual has created a [list of reserved and unreserved labels](https://docs.google.com/spreadsheets/d/1hPeZTL0XuWBxk021VAnmYWiRX6Sc3Ch1wMknO0gkLAA/edit#gid=1813603898) for all members to use. 
 
 Reserved labels are maintained by Artefactual and must not be deleted, changed, or added to without the express consent of the product owner. Adding new labels to the reserved set should only be done after communal discussion and with a clearly-defined need in mind. Reserved labels always begin with one of the following four terms:
 
