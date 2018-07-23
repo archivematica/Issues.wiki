@@ -25,7 +25,7 @@ Column purpose: All new and open issues.
 Rules:
 - Issues appear in _Inbox_ when they are created in Github or Waffle.
 - Issues can be created by anyone (delivery team member, client, community member).
-- New issues should be tagged with the appropriate label(s) (client, phase of project, type, etc.). Add a milestone to the new issue, if known.
+- New issues should be tagged with the appropriate label(s) (client, phase of project, type, etc.).
 - Note that only users with R+W permission to the repository can add labels.
 - New issues can be assigned or not.
 
