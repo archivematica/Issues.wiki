@@ -82,4 +82,4 @@ Rules:
 Column purpose: Issues that have been publicly released (or are otherwise considered complete.)
 
 Rules:
-- Move issues here when the code has been merged into a public release branch of Archivematica (not 1.x).
+- Move issues here when the code has been merged into a public release branch of Archivematica (not 1.x) and the release has been publicly announced.
