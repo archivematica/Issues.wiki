@@ -1,4 +1,4 @@
-Instructions for how to read and interact with Archivematica's [Waffle board](https://waffle.io/artefactual/archivematica).
+[Waffle](https://waffle.io/) is a project management tool that helps us manage Archivematica issues and pull requests in GitHub.  This page contains instructions for how to read and interact with Archivematica's [Waffle board](https://waffle.io/artefactual/archivematica).
 
 For reference: [Waffle keywords](https://help.waffle.io/faq/waffle-workflow/use-waffles-connect-keyword-to-connect-prs-to-issues) for connecting issues and PRs (see also: [Github keywords](https://help.github.com/articles/closing-issues-using-keywords/))
 
