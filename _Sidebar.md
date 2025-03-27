@@ -1,3 +1,2 @@
 [Home](https://github.com/archivematica/Issues/wiki)
-* [About the Roadmap] ()
-* [Archivematica Roadmap] ()
+* [Archivematica Roadmap] (https://github.com/archivematica/Issues/wiki/Roadmap#roadmap)
