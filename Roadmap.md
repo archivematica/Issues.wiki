@@ -1,4 +1,3 @@
-# Archivematica Project Roadmap
 
 ## About the roadmap
 
