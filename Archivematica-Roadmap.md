@@ -35,11 +35,9 @@ _Updated: 27 March 2025_
 ### Next
 
 * 1.19 release planning                                                                    
-  * ElasticSearch upgrade
-  * Django upgrade
 * FPR rules management
 * containerised deployments with Docker
 
 ### Later
 
-* reingest improvements
+* TBD
