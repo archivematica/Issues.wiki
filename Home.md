@@ -1,6 +1,6 @@
 # Welcome to the Archivematica wiki! 
 
-This wiki is for the Archivematica project and associated [dependencies](https://contributors.artefactual.com/dependencies.html#archivematica). You can find the current product Roadmap here.
+This wiki is for the Archivematica project and associated [dependencies](https://contributors.artefactual.com/dependencies.html#archivematica). You can find the current product Roadmap [here](https://github.com/archivematica/Issues/wiki/Archivematica-Roadmap/).
 
 ## How to get involved
 
