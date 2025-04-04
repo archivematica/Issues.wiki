@@ -13,20 +13,25 @@ The [Later](https://github.com/archivematica/Issues/wiki/Archivematica-Roadmap/#
 
 
 # Archivematica Roadmap
-_Updated: 27 March 2025_
+_Updated: 4 April 2025_
 
 ### Now
 
 * 1.18 release - [see milestone](https://github.com/archivematica/Issues/milestone/27)     
   * [PRONOM](https://github.com/archivematica/Issues/issues/1725) update                    
-  * JHOVE [update](https://github.com/archivematica/Issues/issues/1730) and [implementation](https://github.com/archivematica/Issues/issues/1723) improvements                           
+  * JHOVE [update](https://github.com/archivematica/Issues/issues/1730) and [implementation](https://github.com/archivematica/Issues/issues/1723) improvements 
+  * Update compatibility to [Ubuntu 24.04 LTS] (https://github.com/archivematica/Issues/issues/1729)
+  * Fix [bag without bag-it.txt] (https://github.com/archivematica/Issues/issues/1129) from returning as valid - community reported issue  
+  * Drop [Python 3.8] (https://github.com/archivematica/Issues/issues/1721) support                           
 
 ### Next
 
-* 1.19 release planning                                                                    
-* FPR rules management
-* containerised deployments with Docker
+* 1.19 release planning       
+* Django upgrade                                                             
+* Reviewing potential FPR rules and general management of FPR
+* Investigation on containerised deployments with Docker
 
 ### Later
 
-* TBD
+* Further dependency review and updates
+* Investigation of VeraPDF as validation tool
