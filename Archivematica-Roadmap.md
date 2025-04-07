@@ -20,9 +20,9 @@ _Updated: 4 April 2025_
 * 1.18 release - [see milestone](https://github.com/archivematica/Issues/milestone/27)     
   * [PRONOM](https://github.com/archivematica/Issues/issues/1725) update                    
   * JHOVE [update](https://github.com/archivematica/Issues/issues/1730) and [implementation](https://github.com/archivematica/Issues/issues/1723) improvements 
-  * Update compatibility to [Ubuntu 24.04 LTS] (https://github.com/archivematica/Issues/issues/1729)
-  * Fix [bag without bag-it.txt] (https://github.com/archivematica/Issues/issues/1129) from returning as valid - community reported issue  
-  * Drop [Python 3.8] (https://github.com/archivematica/Issues/issues/1721) support                           
+  * Update compatibility to [Ubuntu 24.04 LTS](https://github.com/archivematica/Issues/issues/1729)
+  * Fix [bag without bag-it.txt](https://github.com/archivematica/Issues/issues/1129) from returning as valid - community reported issue  
+  * Drop [Python 3.8](https://github.com/archivematica/Issues/issues/1721) support                           
 
 ### Next
 
