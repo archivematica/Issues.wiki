@@ -13,10 +13,11 @@ The [Later](https://github.com/archivematica/Issues/wiki/Archivematica-Roadmap/#
 
 
 # Archivematica Roadmap
-_Updated: 4 April 2025_
+_Updated: 19 May 2025_
 
 ### Now
 
+* 1.17.1 release - [see milestone](https://github.com/archivematica/Issues/milestone/28)
 * 1.18 release - [see milestone](https://github.com/archivematica/Issues/milestone/27)     
   * [PRONOM](https://github.com/archivematica/Issues/issues/1725) update                    
   * JHOVE [update](https://github.com/archivematica/Issues/issues/1730) and [implementation](https://github.com/archivematica/Issues/issues/1723) improvements 
