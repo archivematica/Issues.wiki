@@ -13,12 +13,12 @@ The [Later](https://github.com/archivematica/Issues/wiki/Archivematica-Roadmap/#
 
 
 # Archivematica Roadmap
-_Updated: 19 May 2025_
+_Updated: 10 June 2025_
 
 ### Now
 
-* 1.17.1 release - [see milestone](https://github.com/archivematica/Issues/milestone/28)
 * 1.18 release - [see milestone](https://github.com/archivematica/Issues/milestone/27)     
+  * ElasticSearch upgrade to 8.x
   * [PRONOM](https://github.com/archivematica/Issues/issues/1725) update                    
   * JHOVE [update](https://github.com/archivematica/Issues/issues/1730) and [implementation](https://github.com/archivematica/Issues/issues/1723) improvements 
   * Update compatibility to [Ubuntu 24.04 LTS](https://github.com/archivematica/Issues/issues/1729)
