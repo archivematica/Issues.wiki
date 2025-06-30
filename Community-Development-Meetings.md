@@ -6,3 +6,4 @@ Currently, we are beta-testing these meetings with selected active contributors.
 
 ## Past meeting minutes
 [2025-05-29](https://docs.google.com/document/d/1r5VNn-_59r625z7UxR-IGxy3Q_S9gO0I9KxlgPHYmPQ/edit?usp=sharing)
+[2025-06-26](https://docs.google.com/document/d/1SZgW-WWFNDNAmNeK3Mz0tK5hvBbqbPxk949g5uwnpRI/edit?usp=sharing)
