@@ -2,6 +2,10 @@
 
 This wiki is for the Archivematica project and associated [dependencies](https://contributors.artefactual.com/dependencies.html#archivematica). You can find the current product Roadmap [here](https://github.com/archivematica/Issues/wiki/Archivematica-Roadmap/).
 
+There are also pages for our contributor community initiatives:
+* [Community Development Meetings](example.com)
+* [Contributor Gatherings](https://github.com/archivematica/Issues/wiki/Contributor-Gatherings)
+
 ## How to get involved
 
 1. You can comment on [existing issues](https://github.com/archivematica/Issues/issues) or [open a new one](https://github.com/archivematica/Issues/blob/main/CONTRIBUTING.md#filing-an-issue). 
