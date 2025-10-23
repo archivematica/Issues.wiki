@@ -13,11 +13,11 @@ The [Later](https://github.com/archivematica/Issues/wiki/Archivematica-Roadmap/#
 
 
 # Archivematica Roadmap
-_Updated: 29 September 2025_
+_Updated: 23 October 2025_
 
 ### Now
 
-* 1.19 release - milestone pending       
+* 1.19 release - [view milestone](https://github.com/archivematica/Issues/milestone/29)      
   * Django upgrade   
 * potential point releases (TBC)                 
 
