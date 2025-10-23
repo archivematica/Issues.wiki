@@ -5,6 +5,8 @@ Artefactual maintainers and contributors report on current release work and refl
 Currently, we are beta-testing these meetings with selected active contributors. Meeting minutes will be made available publicly following the meeting. If you are interested in contributing to the Archivematica project and would like to attend a future meeting, please contact the Community Team at [contributors@artefactual.com](mailto:contributors@artefactual.com). 
 
 ## Past meeting minutes
+[2025-10-23](https://docs.google.com/document/d/1Rmf2ga-VRCUNMOPBzmRSZGCPpts7htw_q1iQjKWlRys/edit?usp=sharing)
+
 [2025-09-25](https://docs.google.com/document/d/16zqCU6FZubEs9mc5WG-bPivPXzW6CyC0_Wja-RCYEN4/edit?usp=sharing)
 
 [2025-08-28](https://docs.google.com/document/d/1syPap0vyoIBBvV5aNCd7p0Z3DKfS6kRpJ1Mm8yO-KCM/edit?usp=sharing)
