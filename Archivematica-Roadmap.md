@@ -13,12 +13,17 @@ The [Later](https://github.com/archivematica/Issues/wiki/Archivematica-Roadmap/#
 
 
 # Archivematica Roadmap
-_Updated: 23 October 2025_
+_Updated: 13 November 2025_
 
 ### Now
 
 * 1.19 release - [view milestone](https://github.com/archivematica/Issues/milestone/29)      
-  * Django upgrade   
+  * [Address slow store_aip tasks when replicating to a large BackBlaze bucket with rclone](https://github.com/archivematica/Issues/issues/1743) - community contribution
+  * [Fix dashboard timeouts in S3 Transfer Sources with 100k+ objects](https://github.com/archivematica/Issues/issues/1755)
+  * [Fix broken 1.18.0 Deb Package for Ubuntu 22.04](https://github.com/archivematica/Issues/issues/1769)
+  * [Remove Python 3.9 as it is now EOL](https://github.com/archivematica/Issues/issues/1760)
+  * Django upgrade  
+ 
 * potential point releases (TBC)                 
 
 ### Next
