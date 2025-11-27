@@ -22,13 +22,12 @@ _Updated: 13 November 2025_
   * [Fix dashboard timeouts in S3 Transfer Sources with 100k+ objects](https://github.com/archivematica/Issues/issues/1755)
   * [Fix broken 1.18.0 Deb Package for Ubuntu 22.04](https://github.com/archivematica/Issues/issues/1769)
   * [Remove Python 3.9 as it is now EOL](https://github.com/archivematica/Issues/issues/1760)
-  * Django upgrade  
- 
-* potential point releases (TBC)                 
+  * [Delete AIP via API](https://github.com/archivematica/Issues/issues/1696)               
 
 ### Next
                                                           
 * 1.20 release planning
+* Django upgrade  
 
 ### Later
 
