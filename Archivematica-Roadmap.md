@@ -13,7 +13,7 @@ The [Later](https://github.com/archivematica/Issues/wiki/Archivematica-Roadmap/#
 
 
 # Archivematica Roadmap
-_Updated: 27 November 2025_
+_Updated: 28 November 2025_
 
 ### Now
 
@@ -23,7 +23,7 @@ _Updated: 27 November 2025_
   * [Fix broken 1.18.0 Deb Package for Ubuntu 22.04](https://github.com/archivematica/Issues/issues/1769)
   * [Remove Python 3.9](https://github.com/archivematica/Issues/issues/1760)
   * [Delete AIP via API](https://github.com/archivematica/Issues/issues/1696)   
-  * Django upgrade             
+  * [Django upgrade](https://github.com/archivematica/Issues/issues/1773)             
 
 ### Next
                                                           
