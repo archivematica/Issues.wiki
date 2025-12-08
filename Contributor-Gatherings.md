@@ -8,9 +8,11 @@ If you would like to attend a future Gathering, or get more information, please 
 
 ## Next Gathering
 
-2 December 2025 - Schedule TBC
+June 2026 - Date & schedule TBC
 
 ## Previous Gatherings
+[December 2025](https://docs.google.com/document/d/1z2hXMTmJvpfU08VQ-Q0beVbCC9wgmY9jHbh6FcxucCk/edit?usp=sharing)
+
 [June 2025](https://docs.google.com/document/d/1hvw5oW0MOuZFDxM7rD8S-lN7_XKg1MwZk7rytsLiSos/edit?usp=sharing)
 
 [January 2025](https://docs.google.com/document/d/1WezFJy-7BEmxP1KcElqBRpB0OmUr0T4nzoRIXlWeXFE/edit?usp=sharing)
