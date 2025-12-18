@@ -1,8 +1,48 @@
-We host monthly community development meetings on the fourth Thursday of the month at 8.30am Pacific time. These meetings bring together Artefactual and community contributors to discuss current release work and review previous work. Facilitated by the Contributor Success Specialist, the meetings provide an open forum for discussing active community contributions and planning future ones.
+We host monthly community development meetings on the fourth Thursday of the month at 8.30am Pacific time (please check [here](https://www.timeanddate.com/worldclock/converter.html) for your time zone). These meetings bring together Artefactual and community contributors to discuss current release work and review previous work. Facilitated by the Contributor Success Specialist, the meetings provide an open forum for discussing active community contributions and planning future ones.
 
 Artefactual maintainers and contributors report on current release work and reflect on the last month’s progress and challenges. Community contributors are given the opportunity to report on their in-progress issues and pull requests, receiving input from the Archivematica maintainers. These meetings provide an opportunity to work closer together, ensuring effective communication and community contributions.
 
-Currently, we are beta-testing these meetings with selected active contributors. Meeting minutes will be made available publicly following the meeting. If you are interested in contributing to the Archivematica project and would like to attend a future meeting, please contact the Community Team at [contributors@artefactual.com](mailto:contributors@artefactual.com). 
+From January to April 2026, we will be opening the first three meetings of the year to all code contributors or potential code contributors. If you are interested in attending the meeting, please see the date and times below. You can join the meeting following the Zoom invite below:
+
+> Topic: AtoM Community Development Meeting
+>
+> Join Zoom Meeting: https://us02web.zoom.us/j/88075305589?pwd=MGQbbZCqJcyOXZrigvhyvLe3mQUKzT.1
+>
+> Meeting ID: 880 7530 5589
+> Passcode: 280019
+
+
+If you have any questions about a community development meeting, please contact the Community Team at [contributors@artefactual.com](mailto:contributors@artefactual.com). 
+
+## 2026 Meeting Schedule
+
+**Thursday, 15 January 2026** at 8:30am Pacific Time
+
+**Thursday, 19 February 2026** at 8:30am Pacific Time
+
+**Thursday, 19 March 2026** at 8:30am Pacific Time
+
+### Meeting agenda
+
+1. Welcome 
+    * Announcements
+    * Roadmap update
+2. Round robin
+    * Everyone is invited to share the following:
+    * What they are working on
+    * Any issues they have had last month
+    * Discuss or ask questions about pull requests or issues
+    * Ask for help
+    * Add anything for later discussion
+3. Current release work
+    * Maintainers
+    * Community contributors
+4. Any other business
+    * Raised from Round Robin
+5. Questions and close 
+    * Next steps
+    * Reminder next meeting: TBC
+
 
 ## Past meeting minutes
 2025-11-27 - meeting cancelled
