@@ -13,23 +13,47 @@ The [Later](https://github.com/archivematica/Issues/wiki/Archivematica-Roadmap/#
 
 
 # Archivematica Roadmap
-_Updated: 28 November 2025_
+_Updated: 18 December 2025_
 
 ### Now
 
-* 1.19 release - [view milestone](https://github.com/archivematica/Issues/milestone/29)      
-  * [Address slow store_aip tasks when replicating to a large BackBlaze bucket with rclone](https://github.com/archivematica/Issues/issues/1743) - community contribution
+* 1.19 release - [view milestone](https://github.com/archivematica/Issues/milestone/29)
+  * [Address slow store_aip tasks when replicating to a large BackBlaze bucket with rclone](https://github.com/archivematica/Issues/issues/1743) - community contribution, Storage Service
   * [Fix dashboard timeouts in S3 Transfer Sources with 100k+ objects](https://github.com/archivematica/Issues/issues/1755)
-  * [Fix broken 1.18.0 Deb Package for Ubuntu 22.04](https://github.com/archivematica/Issues/issues/1769)
   * [Remove Python 3.9](https://github.com/archivematica/Issues/issues/1760)
-  * [Delete AIP via API](https://github.com/archivematica/Issues/issues/1696)   
-  * [Django upgrade](https://github.com/archivematica/Issues/issues/1773)             
+  * [Delete AIP via API](https://github.com/archivematica/Issues/issues/1696)
+  * [Django upgrade](https://github.com/archivematica/Issues/issues/1773) to 5.2
+  * Replace `pip` with `uv`
+  * Upgrade to MySQL 8.4
+  * Drop [Angular](https://angular.dev/) 1.x and upgrade [jQuery](https://jquery.com/) library 
+  * Transfer browser improvements
 
 ### Next
                                                           
-* 1.20 release planning 
+* 1.20 release planning - milestone pending
+* Elasticsearch upgrade to 9.x
+* Django upgrade to 6.2
+* Extend API coverage 
+* Tools extension API
+* Preservation planning API
+* AIP versioning investigations and design
+* Pagination for transfer and ingest tabs
+* Ability to download normalization reports
+
 
 ### Later
 
-* Further dependency review and updates
-* Investigation of VeraPDF as validation tool
+* Simplify PRONOM updates
+* Improve process for tool updating
+* Remove [externals](https://github.com/artefactual/archivematica/tree/qa/1.x/src/archivematica/archivematicaCommon/externals)
+* Investigate simplifying UI (E.g. More intuitive preservation planning tab)
+* Remove need for multiple pipelines
+* Extend options for user permissions
+* Improve error reporting
+* Model Intellectual Entities in AIP metadata
+* Investigate extended functionality and performance
+  * Running Fixity from the UI
+  * Moving and migrating AIPs
+  * DIP on demand
+  * AIP creation reports
+  * Extend [Stored AIP reporting](https://github.com/archivematica/Issues/issues/1770)
