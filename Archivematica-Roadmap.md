@@ -13,7 +13,7 @@ The [Later](https://github.com/archivematica/Issues/wiki/Archivematica-Roadmap/#
 
 
 # Archivematica Roadmap
-_Updated: 18 December 2025_
+_Updated: 23 February 2026_
 
 ### Now
 
@@ -24,7 +24,8 @@ _Updated: 18 December 2025_
   * [Delete AIP via API](https://github.com/archivematica/Issues/issues/1696)
   * [Django upgrade](https://github.com/archivematica/Issues/issues/1773) to 5.2
   * Replace `pip` with `uv`
-  * Upgrade to MySQL 8.4
+  * Upgrade to [MySQL 8.4](https://github.com/archivematica/Issues/issues/1779)
+  * Remove the [Appraisal tab](https://github.com/archivematica/Issues/issues/1776)
   * Drop [Angular](https://angular.dev/) 1.x and upgrade [jQuery](https://jquery.com/) library 
   * Transfer browser improvements
 
