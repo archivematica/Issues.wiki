@@ -16,8 +16,6 @@ If you have any questions about a community development meeting, please contact 
 
 ## 2026 Meeting Schedule
 
-~~**Thursday, 22 January 2026** at 8:30am Pacific Time~~ - _THIS MEETING IS CANCELLED_
-
 **Thursday, 26 February 2026** at 8:30am Pacific Time
 
 **Thursday, 26 March 2026** at 8:30am Pacific Time
@@ -45,6 +43,8 @@ If you have any questions about a community development meeting, please contact 
 
 
 ## Past meeting minutes
+2026-01-22 - meeting cancelled
+
 2025-11-27 - meeting cancelled
 
 [2025-10-23](https://docs.google.com/document/d/1Rmf2ga-VRCUNMOPBzmRSZGCPpts7htw_q1iQjKWlRys/edit?usp=sharing)
