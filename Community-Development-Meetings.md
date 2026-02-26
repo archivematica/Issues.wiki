@@ -8,9 +8,9 @@ From January to April 2026, we will be opening the first three meetings of the y
 >
 > Join Zoom Meeting: https://us02web.zoom.us/j/83013075201?pwd=VLO6ibe53Kb5r32jnsTGJa45FAimYG.1
 >
-> Meeting ID: 830 1307 5201
+> Meeting ID: 880 7530 5589
 >
-> Passcode: 929555
+> Passcode: 280019
 
 
 If you have any questions about a community development meeting, please contact the Community Team at [contributors@artefactual.com](mailto:contributors@artefactual.com). 
