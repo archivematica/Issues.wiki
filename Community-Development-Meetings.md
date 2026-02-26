@@ -9,14 +9,13 @@ From January to April 2026, we will be opening the first three meetings of the y
 > Join Zoom Meeting: https://us02web.zoom.us/j/83013075201?pwd=VLO6ibe53Kb5r32jnsTGJa45FAimYG.1
 >
 > Meeting ID: 830 1307 5201
+>
 > Passcode: 929555
 
 
 If you have any questions about a community development meeting, please contact the Community Team at [contributors@artefactual.com](mailto:contributors@artefactual.com). 
 
 ## 2026 Meeting Schedule
-
-**Thursday, 26 February 2026** at 8:30am Pacific Time
 
 **Thursday, 26 March 2026** at 8:30am Pacific Time
 
@@ -43,6 +42,8 @@ If you have any questions about a community development meeting, please contact 
 
 
 ## Past meeting minutes
+[2026-02-26](https://docs.google.com/document/d/1tf3_7FuKT1dMyDNtYaOKzD8FGFpdDNiE6GRBHJa8j_A/edit?usp=sharing)
+
 2026-01-22 - meeting cancelled
 
 2025-11-27 - meeting cancelled
