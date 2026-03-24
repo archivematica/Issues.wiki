@@ -13,11 +13,11 @@ The [Later](https://github.com/archivematica/Issues/wiki/Archivematica-Roadmap/#
 
 
 # Archivematica Roadmap
-_Updated: 23 February 2026_
+_Updated: 24 March 2026_
 
 ### Now
 
-* 1.19 release - [view milestone](https://github.com/archivematica/Issues/milestone/29)
+* 1.19 release - [view milestone](https://github.com/archivematica/Issues/milestone/29) or [triage-release-1.19 label](https://github.com/archivematica/Issues/issues?q=is%3Aissue%20state%3Aopen%20label%3Atriage-release-1.19)
   * [Address slow store_aip tasks when replicating to a large BackBlaze bucket with rclone](https://github.com/archivematica/Issues/issues/1743) - community contribution, Storage Service
   * [Fix dashboard timeouts in S3 Transfer Sources with 100k+ objects](https://github.com/archivematica/Issues/issues/1755)
   * [Remove Python 3.9](https://github.com/archivematica/Issues/issues/1760)
@@ -27,7 +27,8 @@ _Updated: 23 February 2026_
   * Upgrade to [MySQL 8.4](https://github.com/archivematica/Issues/issues/1779)
   * Remove the [Appraisal tab](https://github.com/archivematica/Issues/issues/1776)
   * Drop [Angular](https://angular.dev/) 1.x and upgrade [jQuery](https://jquery.com/) library 
-  * Transfer browser improvements
+  * Update [PRONOM version](https://github.com/archivematica/Issues/issues/1778)
+  * Transfer browser improvements, including [giving immediate feedback when hitting "Start Transfer" button](https://github.com/archivematica/Issues/issues/1011)
 
 ### Next
                                                           
