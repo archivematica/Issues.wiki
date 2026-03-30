@@ -17,7 +17,7 @@ If you have any questions about a community development meeting, please contact 
 
 ## 2026 Meeting Schedule
 
-**To be announced shortly**
+**Thursday, 23 April 2026 at 11.30am Eastern Time**
 
 ### Meeting agenda
 
