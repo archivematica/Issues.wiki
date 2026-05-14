@@ -20,6 +20,10 @@ If you have any questions about a community development meeting, please contact 
 
 ~~**Thursday, 28 May 2026 at 11.30am Eastern Time**~~ - Cancelled, this is being moved to the Contributor Gathering, more details to follow
 
+**Thursday, 4 June 2026 at 11.30am Eastern Time** - Part of the Contributors Gathering
+
+> Zoom link: https://us02web.zoom.us/j/84063749733?pwd=4BrjOkyLruEsDZbhPhxNgAdmLf2pN9.1 
+
 **Thursday, 25 June 2026 at 11.30am Eastern Time**
 
 **Thursday, 23 July 2026 at 11.30am Eastern Time**
