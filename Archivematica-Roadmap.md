@@ -13,7 +13,7 @@ The [Later](https://github.com/archivematica/Issues/wiki/Archivematica-Roadmap/#
 
 
 # Archivematica Roadmap
-_Updated: 24 March 2026_
+_Updated: 4 June 2026_
 
 ### Now
 
