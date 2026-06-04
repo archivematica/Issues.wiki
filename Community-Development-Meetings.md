@@ -18,12 +18,6 @@ If you have any questions about a community development meeting, please contact 
 
 ## 2026 Meeting Schedule
 
-~~**Thursday, 28 May 2026 at 11.30am Eastern Time**~~ - Cancelled, this is being moved to the Contributor Gathering, more details to follow
-
-**Thursday, 4 June 2026 at 11.30am Eastern Time** - Part of the Contributors Gathering
-
-> Zoom link: https://us02web.zoom.us/j/84063749733?pwd=4BrjOkyLruEsDZbhPhxNgAdmLf2pN9.1 
-
 **Thursday, 25 June 2026 at 11.30am Eastern Time**
 
 **Thursday, 23 July 2026 at 11.30am Eastern Time**
@@ -59,6 +53,8 @@ If you have any questions about a community development meeting, please contact 
 
 
 ## Past meeting minutes
+[2026-06-04](https://docs.google.com/document/d/1Y4QKzkQfdk9IKHHXGHwaLYai79Wf42RfyiobFFaIhjo/edit?usp=sharing)
+
 [2026-04-23](https://docs.google.com/document/d/1Z5HtWsTj-b8-G7MEDHA0rmwawjwjKEEZKqBdyTxTXNU/edit?usp=sharing)
 
 [2026-03-26](https://docs.google.com/document/d/10kE1RFAELuvha283C_SaOVILxNMUpA0vB49-m75o4xI/edit?usp=sharing)
