@@ -8,9 +8,11 @@ If you would like to attend a future Gathering, or get more information, please 
 
 ## Next Gathering
 
-**Thursday, 4 June 2026 from 1:00pm UTC** - see [schedule](https://docs.google.com/document/d/1URxvRbws8c2-CiAttzKZyd95msVHEBqTSSi87rlRqQ8/edit?usp=sharing) for details. Join via Zoom at 2:00pm UTC - link [here]( https://us02web.zoom.us/j/84063749733?pwd=4BrjOkyLruEsDZbhPhxNgAdmLf2pN9.1)
+TBC - November or December 2026
 
 ## Previous Gatherings
+[June 2026](https://docs.google.com/document/d/1nF1P2EsrlwY5ZyOo1dS8lM5Wgi_pjhyzeWviJATFxaI/edit?usp=sharing)
+
 [December 2025](https://docs.google.com/document/d/1z2hXMTmJvpfU08VQ-Q0beVbCC9wgmY9jHbh6FcxucCk/edit?usp=sharing)
 
 [June 2025](https://docs.google.com/document/d/1hvw5oW0MOuZFDxM7rD8S-lN7_XKg1MwZk7rytsLiSos/edit?usp=sharing)
