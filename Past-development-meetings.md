@@ -48,7 +48,7 @@ Please note, links to the Archivematica wiki, wiki.archivematica.org, currently 
 
 [Meeting 20110914](https://drive.google.com/file/d/1cLmgvgBhdm8UxkBIp4lUa4G6DDneHNkE/view?usp=drive_link)
 
-[Meeting 20110921](hhttps://drive.google.com/file/d/1u_8IModgoPV9iZz4Z1Qoj6tBa-4N8_jF/view?usp=drive_link)
+[Meeting 20110921](https://drive.google.com/file/d/1u_8IModgoPV9iZz4Z1Qoj6tBa-4N8_jF/view?usp=drive_link)
 
 [Meeting 20110928](https://drive.google.com/file/d/1CFZNyqjzAoTRrj_2cP_yE-AlW_GDkZx1/view?usp=drive_link)
 
