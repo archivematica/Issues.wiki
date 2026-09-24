@@ -18,10 +18,6 @@ If you have any questions about a community development meeting, please contact 
 
 ## 2026 Meeting Schedule
 
-_**August meeting cancelled**_
-
-**Thursday, 24 September 2026 at 11.30am Eastern Time**
-
 **Thursday, 22 October 2026 at 11.30am Eastern Time**
 
 **Thursday, 26 November 2026 at 11.30am Eastern Time**
@@ -49,6 +45,8 @@ _**August meeting cancelled**_
 
 
 ## Past meeting minutes
+[2026-09-24](https://docs.google.com/document/d/1GYpnD3f1xD2ke3Ws2bu8NpECPdc9nXRTUSo2KvnVVOo/edit?usp=sharing)
+
 2026-08-27 -- meeting cancelled, no minutes
 
 [2026-07-23](https://docs.google.com/document/d/1prM-UzKZZQD3yg7E3qq3El4c1THm9TDN7-Zy9UQirIs/edit?usp=sharing)
