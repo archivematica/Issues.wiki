@@ -13,13 +13,15 @@ The [Later](https://github.com/archivematica/Issues/wiki/Archivematica-Roadmap/#
 
 
 # Archivematica Roadmap
-_Updated: 4 June 2026_
+_Updated: 28 September 2026_
 
 ### Now
 
 * Reviewing deployment methods for Archivematica
 * 1.19 release - [view milestone](https://github.com/archivematica/Issues/milestone/29) or [triage-release-1.19 label](https://github.com/archivematica/Issues/issues?q=is%3Aissue%20state%3Aopen%20label%3Atriage-release-1.19)
   * [Address slow store_aip tasks when replicating to a large BackBlaze bucket with rclone](https://github.com/archivematica/Issues/issues/1743) - community contribution, Storage Service
+  *  * [Improve resilience of XML metadata validation](https://github.com/archivematica/Issues/issues/1810) -- community contribution
+  * Make Archivematica compatible with [Ubuntu 26.04](https://github.com/archivematica/Issues/issues/1816)
   * [Fix dashboard timeouts in S3 Transfer Sources with 100k+ objects](https://github.com/archivematica/Issues/issues/1755)
   * [Remove Python 3.9](https://github.com/archivematica/Issues/issues/1760)
   * [Delete AIP via API](https://github.com/archivematica/Issues/issues/1696)
@@ -30,6 +32,10 @@ _Updated: 4 June 2026_
   * Drop [Angular](https://angular.dev/) 1.x and upgrade [jQuery](https://jquery.com/) library 
   * Update [PRONOM version](https://github.com/archivematica/Issues/issues/1778)
   * Transfer browser improvements, including [giving immediate feedback when hitting "Start Transfer" button](https://github.com/archivematica/Issues/issues/1011)
+  * Fix bug: [re-ingesting uncompressed AIP results in processingMCP.xml file in bag](https://github.com/archivematica/Issues/issues/1813)
+  * [Stop disable replica locations from making replicas](https://github.com/archivematica/Issues/issues/1809)
+  * Dspace transfers can incorrectly group license files as original files](https://github.com/archivematica/Issues/issues/1808)
+ 
 
 ### Next
                                                           
