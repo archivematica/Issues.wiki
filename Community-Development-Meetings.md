@@ -18,8 +18,6 @@ If you have any questions about a community development meeting, please contact 
 
 ## 2026 Meeting Schedule
 
-**Thursday, 22 October 2026 at 11.30am Eastern Time**
-
 **Thursday, 26 November 2026 at 11.30am Eastern Time**
 
 ### Meeting agenda
@@ -45,6 +43,8 @@ If you have any questions about a community development meeting, please contact 
 
 
 ## Past meeting minutes
+[2026-10-22](https://docs.google.com/document/d/1v-lnLJMK7CSnCobZ0L9Axck-LB2z-JFJ6elpI1uKHoc/edit?usp=sharing) 
+
 [2026-09-24](https://docs.google.com/document/d/1GYpnD3f1xD2ke3Ws2bu8NpECPdc9nXRTUSo2KvnVVOo/edit?usp=sharing)
 
 2026-08-27 -- meeting cancelled, no minutes
