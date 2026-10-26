@@ -8,7 +8,11 @@ If you would like to attend a future Gathering, or get more information, please 
 
 ## Next Gathering
 
-TBC - November or December 2026
+**Thursday, 3 December 2025 from 11.30am - 1:00pm Eastern Time**
+
+[Joining link](https://us02web.zoom.us/j/85937858323?pwd=Gi9sEOArA5S8J3N4oafHInU6ZvFp0X.1)
+
+We will be having a mini gathering to discuss scaling up Archivematica. We will be hearing from Permanent and CERN, but invite others to share their large-scale Archivematica setups as well.
 
 ## Previous Gatherings
 [June 2026](https://docs.google.com/document/d/1nF1P2EsrlwY5ZyOo1dS8lM5Wgi_pjhyzeWviJATFxaI/edit?usp=sharing)
