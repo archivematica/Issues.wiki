@@ -16,9 +16,9 @@ From April 2026, meetings will remain open to all code contributors or potential
 
 If you have any questions about a community development meeting, please contact the Community Team at [contributors@artefactual.com](mailto:contributors@artefactual.com). 
 
-## 2026 Meeting Schedule
+## 2027 Meeting Schedule
 
-**Thursday, 26 November 2026 at 11.30am Eastern Time**
+**Stay tuned for 2027 meeting schedule**
 
 ### Meeting agenda
 
@@ -43,6 +43,8 @@ If you have any questions about a community development meeting, please contact 
 
 
 ## Past meeting minutes
+[2026-11-26](https://docs.google.com/document/d/1HPX049rV8-re1kqRy-Vk8D6izsaSa2xilsdIK9-cVco/edit?usp=sharing)
+
 [2026-10-22](https://docs.google.com/document/d/1v-lnLJMK7CSnCobZ0L9Axck-LB2z-JFJ6elpI1uKHoc/edit?usp=sharing) 
 
 [2026-09-24](https://docs.google.com/document/d/1GYpnD3f1xD2ke3Ws2bu8NpECPdc9nXRTUSo2KvnVVOo/edit?usp=sharing)
