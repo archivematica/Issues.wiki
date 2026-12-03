@@ -13,11 +13,12 @@ The [Later](https://github.com/archivematica/Issues/wiki/Archivematica-Roadmap/#
 
 
 # Archivematica Roadmap
-_Updated: 28 September 2026_
+_Updated: 3 December 2026_
 
 ### Now
 
 * Reviewing deployment methods for Archivematica
+* Security reviews
 * 1.19 release - [view milestone](https://github.com/archivematica/Issues/milestone/29) or [triage-release-1.19 label](https://github.com/archivematica/Issues/issues?q=is%3Aissue%20state%3Aopen%20label%3Atriage-release-1.19)
   * [Address slow store_aip tasks when replicating to a large BackBlaze bucket with rclone](https://github.com/archivematica/Issues/issues/1743) - community contribution, Storage Service
   *  * [Improve resilience of XML metadata validation](https://github.com/archivematica/Issues/issues/1810) -- community contribution
